@@ -3,21 +3,21 @@
 
 **To explain the concept of Spring life cycle, lets change the beanLifeCycle-applicationContext.xml file.**
 
-`<beans…>`
+<beans…>
 
- `<bean id="myService"`
-    	`class="com.branch.springwork.MyEmployeeService" />`
+ <bean id="myService"
+    	class="com.branch.springwork.MyEmployeeService" />
     
-    `<bean id="myTeam"`
-    	`class="com.branch.springwork.MarkettingTeam"`
-    	`init-method = "doMyStartupStuff"`
-    	`destroy-method = "doMyCleanupStuff">`
+    <bean id="myTeam"
+    	class="com.branch.springwork.MarkettingTeam"
+    	init-method = "doMyStartupStuff"
+    	destroy-method = "doMyCleanupStuff">
     	
-    	 `<!-- Set up the constructor injection -->`
-    	 `<constructor-arg ref="myService" />`
-    `</bean>`
+    	 <!-- Set up the constructor injection -->
+    	 <constructor-arg ref="myService" />
+    </bean>
 
-`</beans>`
+</beans>
 
 Notice that in xml file we have added init-method and destroy-method.
 
