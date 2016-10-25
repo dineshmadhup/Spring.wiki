@@ -23,34 +23,46 @@ The primary function of configuring spring container is
 	To create and manage objects (Inversion of Control)
 	To inject object’s dependencies (dependency injection)
 
+## Steps to develop Spring:
+1. Configure Spring Beans
+2. Create a Spring Container
+3. Retrieve a beans from Spring Container
+
+**Step 1:**
+
+
 XML Configuration File: applicationContext.xml
 
-## Steps 1. Configure Spring Beans
+## Steps 1: Configure Spring Beans
+**applicationContext.xml**
 
-<beans>
+<beans ...>
 <bean id="myTeam"
     	class=“com.branch.springwork.MarkettingTeam">
 </bean>
 </beans>
 
+Here com.branch.springwork.MarkettingTeam is the fully qualified name of implementation class named MarkettingTeam.
 
+## Step 2: Create a Spring Container
 
-## Steps 2. Create a Spring Container
+Spring container is generally known as ApplicationContext. _Reference: Spring Documentation_
 
-TestSpringApp.java
+ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
 
-ClassPathXmlApplicationContext context = 
-new ClassPathXmlApplicationContext("applicationContext.xml");
+## Step 3: Retrieve a beans from Spring Container
 
+// create a spring container
+ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
 
-## Steps 3. Retrieve Beans from Container
+// retrieve beans from spring container
+Manager manager = context.getBean("**myTeam**", **Manager.class**);
 
-Manager manager = context.getBean("myTeam", Manager.class);
+In applicationContext.xml file:
+                        <bean id="**myTeam**"
+                              class=“com.branch.springwork.**MarkettingTeam**">
 
-File: applicationContext.xml:
-
-<bean id="myTeam"
-    	class=“com.branch.springwork.MarkettingTeam">
+**myTeam** is bean id in which should match with configuration file (applicationContext.xml). **Manager.class** is interface which is implemented in MarkettingTeam
 
 
 ## Injection Types: In this project I have used Constructor injection
@@ -67,10 +79,8 @@ In applicationContext.xml file, we have following lines of bean id code and cons
 	
 	<constructor-arg ref="myService" />
 
-With the reference of above bean id, Spring Framework creates behind the scene:
-
+With the reference of above bean id, what Spring Framework creates behind the scene is:
 
 EmployeeService myService = new MyEmployeeService()
 
 Manager myteam = new MarkettingTeam(myService)
-
