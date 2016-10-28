@@ -26,3 +26,26 @@ Spring will scan for a component that implements EmployeeService interface
 
 - Injecting EmployeeService in to Manager Implementation
 - Spring will scan @Components
+
+## Setter Injection:
+
+This is very simple process, you just need to replace constructor with setter method and mark the method as 
+
+@Autowired.
+
+public EngineeringTeam(EmployeeService empService) {
+
+     this.empService = empService;
+
+}
+
+Replace above constructor with following setter method:
+
+@Autowired
+
+public void setEmployeeService(EmployeeService empService) {
+    
+     this.empService = empService;
+
+}
+
