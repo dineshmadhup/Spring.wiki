@@ -53,6 +53,6 @@ public class EngineeringTeam implements Manager {
 //retrieve bean from spring container
 Manager manager = context.getBean("engineeringTeam", Manager.class);
 
-Notice that class name is:** EngineeringTeam**
+Notice that class name is:_EngineeringTeam_
 
-And corresponding bean id is:** engineeringTeam**
+And corresponding bean id is:_engineeringTeam_
