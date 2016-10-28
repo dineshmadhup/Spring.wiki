@@ -12,6 +12,7 @@ Config your spring beans with annotation
 ### Example: spring-annotations-module-4
 
 **Development Process steps:**
+
 **1. Enable component scanning in the spring config file.**
 
 <!-- add entry to enable component scanning -->
