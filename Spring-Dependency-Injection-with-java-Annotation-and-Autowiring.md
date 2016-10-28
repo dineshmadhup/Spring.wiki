@@ -29,7 +29,7 @@ Spring will scan for a component that implements EmployeeService interface
 
 ## Setter Injection:
 
-This is very simple process, you just need to replace constructor with setter method and mark the method as 
+This is very simple process, you just need to replace constructor with setter method and mark the method as follows:
 
 @Autowired.
 
