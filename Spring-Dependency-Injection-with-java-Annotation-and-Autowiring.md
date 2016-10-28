@@ -51,6 +51,10 @@ public void setEmployeeService(EmployeeService empService) {
 
 ## Field Injection:
 
+Configure the dependency injection with Autowired Annotation
+-Applied directly to the field
+-No need for setter methods 
+
 In this way, you mark data field as @Autowired
 
 For example:
@@ -58,4 +62,3 @@ For example:
 @Autowired
 
 private EmployeeService empService;
-
