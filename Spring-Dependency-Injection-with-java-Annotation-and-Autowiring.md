@@ -49,3 +49,12 @@ public void setEmployeeService(EmployeeService empService) {
 
 }
 
+## Field Injection:
+
+In this way, you mark data field as @Autowired
+
+For example:
+@Autowired
+
+private EmployeeService empService;
+
