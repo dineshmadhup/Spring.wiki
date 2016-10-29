@@ -9,9 +9,9 @@ public static void main(String[] args) {
 				new	ClassPathXmlApplicationContext("beanScope-applicationContext.xml");
 		
 		//retrieve bean from spring container
-		Manager manager = context.getBean("**engineeringTeam**", Manager.class);
+		Manager manager = context.getBean("engineeringTeam", Manager.class);
 		
-		Manager myManager = context.getBean("**engineeringTeam**", Manager.class);
+		Manager myManager = context.getBean("engineeringTeam", Manager.class);
 		
 		// check if they are the same
 		
@@ -34,8 +34,11 @@ public static void main(String[] args) {
 In **EngineeringTeam** class we have configured like this:
 
 @Component
+
 //@Scope("singleton")
+
 @Scope("prototype")
+
 public class EngineeringTeam implements Manager {
 
 …….
