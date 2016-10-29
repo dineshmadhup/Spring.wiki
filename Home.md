@@ -23,6 +23,11 @@ The primary function of configuring spring container is
 	To create and manage objects (Inversion of Control)
 	To inject object’s dependencies (dependency injection)
 
+## There are 3 ways of configuring Spring Container:
+1. XML configuration file
+2. Java Annotation
+3. Java Source Code
+
 ## Steps to develop Spring:
 1. Configure Spring Beans
 2. Create a Spring Container
@@ -30,16 +35,20 @@ The primary function of configuring spring container is
 
 **Step 1:**
 
-
 XML Configuration File: applicationContext.xml
 
 ## Steps 1: Configure Spring Beans
+
 **applicationContext.xml**
 
 <beans ...>
+
 <bean id="myTeam"
+
     	class=“com.branch.springwork.MarkettingTeam">
+
 </bean>
+
 </beans>
 
 Here com.branch.springwork.MarkettingTeam is the fully qualified name of implementation class named MarkettingTeam.
