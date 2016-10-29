@@ -1,3 +1,4 @@
+## This description is based on code provided in module-10
 Traditional java objects starts calling a new operator which instantiates the object and finalize() method is getting called when the object is eligible for garbage collection.
 
 Life cycle of Spring beans are different as compared to traditional java objects.
