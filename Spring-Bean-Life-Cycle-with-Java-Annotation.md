@@ -9,15 +9,23 @@ Spring 2.5 onwards we can use annotations to specify life cycle methods using @P
 **Engineering Team class is configured using @PostConstruct and @PreDestroy annotations.**
 
 ### // define my init method
+
 @PostConstruct
+
 public void doMyStartupStuff() {
+
 	System.out.println("Engineering team: inside my doMyStartupStuff()");
+
 }
 
 ### // define my destroy method
+
 @PreDestroy
+
 public void doMyCleanupStuff() {
+
 	System.out.println("Engineering team: inside my ddoMyCleanupStuff()");
+
 }
 
 ### Main function:
