@@ -33,7 +33,7 @@ The primary function of configuring spring container is
 2. Create a Spring Container
 3. Retrieve a beans from Spring Container
 
-**Step 1:**
+**Steps:**
 
 XML Configuration File: applicationContext.xml
 
@@ -41,17 +41,6 @@ XML Configuration File: applicationContext.xml
 
 **applicationContext.xml**
 
-<beans ...>
-
-<bean id="myTeam" 
-
-          class=“com.branch.springwork.MarkettingTeam">
-
-
-</bean>
-
-
-</beans>
 
 
 Here com.branch.springwork.MarkettingTeam is the fully qualified name of implementation class named MarkettingTeam.
