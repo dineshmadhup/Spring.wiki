@@ -41,16 +41,15 @@ XML Configuration File: applicationContext.xml
 
 **applicationContext.xml**
 
-<beans ...>
+`<beans ...>`
 
- <bean id="myTeam"
-    	class="com.branch.springwork.MarkettingTeam">
+`<bean id="myTeam"`
     	
-    </bean>
+     `class="com.branch.springwork.MarkettingTeam">`
+    	
+`</bean>`
 
-</bean>
-
-</beans>
+`</beans>`
 
 Here com.branch.springwork.MarkettingTeam is the fully qualified name of implementation class named MarkettingTeam.
 
