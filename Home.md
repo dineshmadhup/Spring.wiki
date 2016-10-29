@@ -45,7 +45,7 @@ XML Configuration File: applicationContext.xml
 
 `<bean id="myTeam"`
     	
-     `class="com.branch.springwork.MarkettingTeam">`
+     class="com.branch.springwork.MarkettingTeam">
     	
 `</bean>`
 
