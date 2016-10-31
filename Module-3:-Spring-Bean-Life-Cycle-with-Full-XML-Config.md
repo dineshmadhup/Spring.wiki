@@ -50,5 +50,3 @@ MarkettingTeam: doMyCleanupStuff---: inside method doMyCleanupStuff
 ## Conclusion:
 
 Container Started => Bean Instantiated => Dependencies Injected => Internal Spring Processing => Your Custom Init method => Bean is Ready for Use/Container is Shutdown => Your Custom Destroy Method =>Stop
-
-Image Reference: luv2code.com
