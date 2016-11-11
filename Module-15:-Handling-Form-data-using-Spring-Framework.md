@@ -74,6 +74,8 @@ The HTML form then sends a GET request for /processForm by returning the name of
 
 ### application.jsp
 
+'<html>'
+
 `<head>`
 
 `<title>Application form</title>`
@@ -95,6 +97,8 @@ The HTML form then sends a GET request for /processForm by returning the name of
 `Phone: ${param.personEmail}`
 
 '</body>`
+
+'<html>'
 
 ## Client Request ==> /showForm ==> /processForm ==> View (application.jsp)
 
