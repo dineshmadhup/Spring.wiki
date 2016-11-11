@@ -5,6 +5,7 @@ The Spring’s approach to building a website is to submit a HTTP requests that 
 The ApplicationController in below code using a controller method to show the initial HTML form.
 
 @Controller
+
 public class ApplicationController {
 	
 	// need a controller method to show the initial HTML form
