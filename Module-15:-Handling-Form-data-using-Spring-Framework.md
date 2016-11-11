@@ -43,37 +43,37 @@ The mapping annotations allows us to use map HTTP requests to specific controlle
 
 `<body>`
 
-	`<h2>Application Form:</h2>`
+	<h2>Application Form:</h2>
 
-     `<form action="processForm" method="GET">`
+     <form action="processForm" method="GET">
 
-     `<input type="text" name="personName" placeholder="Your full name please"/>`
+     <input type="text" name="personName" placeholder="Your full name please"/>
 
-     `<br><br>`
+     <br><br>
 
-     `<input type="text" name="personAddress" placeholder="Your address please"/>`
+     <input type="text" name="personAddress" placeholder="Your address please"/>
 
-     `<br><br>`
+     <br><br>
 
-     `<input type="text" name="personEmail" placeholder="Your email Please"/>`
+     <input type="text" name="personEmail" placeholder="Your email Please"/>
 
-     `<br><br>`
+     <br><br>
 
-     `<input type="text" name="personPhone" placeholder="Your phone number Please"/>`
+     <input type="text" name="personPhone" placeholder="Your phone number Please"/>
 
-     `<br><br>`
+     <br><br>
 
-     `<input type="submit" />`
+     <input type="submit" />
 
-     `</form>`
+     </form>
 
-     `<br><br>`
+     <br><br>
 
-     `<p>We keep your data confidential.</p>`
+     <p>We keep your data confidential.</p>
 
-`</body>`
+</body>
 
-`</html>`
+</html>
 
 The HTML form then sends a GET request for /processForm by returning the name of the view (application in this example). The view is responsible for rendering the HTML content.
 
@@ -82,24 +82,43 @@ The HTML form then sends a GET request for /processForm by returning the name of
 ### application.jsp
 
 `<html>`
+
 `<head>`
+
 `<title>Application form</title>`
+
 `</head>`
+
 `<body>`
+
 `Thank you for submitting application form to us!`
+
 `<br><br>`
+
 `<h2>Your Details: </h2>`
+
 `<br><br>`
+
 `Name: ${param.personName}`
+
 `<br><br>`
+
 `Address: ${param.personAddress}`
+
 `<br><br>`
+
 `Email: ${param.personEmail}`
+
 `<br><br>`
+
 `Phone: ${param.personEmail}`
     
 `</body>`
+
 `</html>`
 
 ## Client Request ==> /showForm ==> /processForm ==> View (application.jsp)
 
+References:
+1. Handling Form Submission: https://spring.io/guides/gs/handling-form-submission/
+2. luv2code.com: http://www.luv2code.com
