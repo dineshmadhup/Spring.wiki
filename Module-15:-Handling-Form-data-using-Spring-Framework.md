@@ -74,7 +74,7 @@ The HTML form then sends a GET request for /processForm by returning the name of
 
 ### application.jsp
 
-'<html>'
+`<html>`
 
 `<head>`
 
