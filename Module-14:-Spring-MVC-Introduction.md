@@ -173,10 +173,15 @@ You use the @RequestMapping annotation to map URLs such as /appointments onto an
 **main-menu.jsp**
 
 `<!DOCTYPE html>`
+
 `<body>`
+
 `<div class="container">`
+
 `<h2>Spring MVC Demo - Home Page</h2>`
+
 `</div>`
+
 `</body>`
 
 
