@@ -31,17 +31,15 @@ The mapping annotations allows us to use map HTTP requests to specific controlle
 
 ### application-form.jsp:
 
-`<!Doctype html>`
+<html>
 
-`<html>`
+<head>
 
-`<head>`
+<title>Application form</title>
 
-`<title>Application form</title>`
+</head>
 
-`</head>`
-
-`<body>`
+<body>
 
 	<h2>Application Form:</h2>
 
