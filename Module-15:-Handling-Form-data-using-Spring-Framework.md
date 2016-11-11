@@ -73,25 +73,22 @@ The HTML form then sends a GET request for /processForm by returning the name of
 ## view:
 
 ### application.jsp
-  <head>
-     <title>Application form</title>
-  </head>
+`<head>`
+`<title>Application form</title>`
+`</head>`
+`<body>`
+`<p>Thank you for submitting application form to us!</p>`
 
-  <body>
+`<h2>Your Details: </h2>`
 
-   Thank you for submitting application form to us!
+`Name: ${param.personName}`
 
-  <h2>Your Details: </h2>
+`Address: ${param.personAddress}`
 
- Name: ${param.personName}
+`Email: ${param.personEmail}`
 
- Address: ${param.personAddress}
-
- Email: ${param.personEmail}
-
- Phone: ${param.personEmail}
-    
- </body>
+`Phone: ${param.personEmail}`
+'</body>`
 
 ## Client Request ==> /showForm ==> /processForm ==> View (application.jsp)
 
