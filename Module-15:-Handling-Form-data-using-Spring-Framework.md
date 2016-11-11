@@ -96,9 +96,9 @@ The HTML form then sends a GET request for /processForm by returning the name of
 
 `Phone: ${param.personEmail}`
 
-'</body>`
+`</body>`
 
-'<html>'
+`<html>`
 
 ## Client Request ==> /showForm ==> /processForm ==> View (application.jsp)
 
