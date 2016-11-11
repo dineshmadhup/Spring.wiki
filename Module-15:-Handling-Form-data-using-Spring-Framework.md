@@ -81,44 +81,44 @@ The HTML form then sends a GET request for /processForm by returning the name of
 
 ### application.jsp
 
-`<html>`
+<html>
 
-`<head>`
+<head>
 
-`<title>Application form</title>`
+<title>Application form</title>
 
-`</head>`
+</head>
 
-`<body>`
+<body>
 
-`Thank you for submitting application form to us!`
+Thank you for submitting application form to us!
 
-`<br><br>`
+<br><br>
 
-`<h2>Your Details: </h2>`
+<h2>Your Details: </h2>
 
-`<br><br>`
+<br><br>
 
-`Name: ${param.personName}`
+Name: ${param.personName}
 
-`<br><br>`
+<br><br>
 
-`Address: ${param.personAddress}`
+Address: ${param.personAddress}
 
-`<br><br>`
+<br><br>
 
-`Email: ${param.personEmail}`
+Email: ${param.personEmail}
 
-`<br><br>`
+<br><br>
 
-`Phone: ${param.personEmail}`
+Phone: ${param.personEmail}
     
-`</body>`
+</body>
 
-`</html>`
+</html>
 
 ## Client Request ==> /showForm ==> /processForm ==> View (application.jsp)
 
-References:
+## References:
 1. Handling Form Submission: https://spring.io/guides/gs/handling-form-submission/
 2. luv2code.com: http://www.luv2code.com
