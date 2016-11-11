@@ -26,7 +26,6 @@ The mapping annotations allows us to use map HTTP requests to specific controlle
 ### 1. /showForm ==> mapped to showForm() method ==>which returns “application-from”
 ### 2. /processForm ==> mapped to processForm() method ==>which returns “application”
 
-
 ## Application Form (/showForm)
 
 ### application-form.jsp:
@@ -91,23 +90,15 @@ The HTML form then sends a GET request for /processForm by returning the name of
 
 Thank you for submitting application form to us!
 
-<br><br>
-
 <h2>Your Details: </h2>
 
 <br><br>
 
 Name: ${param.personName}
 
-<br><br>
-
 Address: ${param.personAddress}
 
-<br><br>
-
 Email: ${param.personEmail}
-
-<br><br>
 
 Phone: ${param.personEmail}
     
