@@ -73,10 +73,15 @@ The HTML form then sends a GET request for /processForm by returning the name of
 ## view:
 
 ### application.jsp
+
 `<head>`
+
 `<title>Application form</title>`
+
 `</head>`
+
 `<body>`
+
 `<p>Thank you for submitting application form to us!</p>`
 
 `<h2>Your Details: </h2>`
@@ -88,6 +93,7 @@ The HTML form then sends a GET request for /processForm by returning the name of
 `Email: ${param.personEmail}`
 
 `Phone: ${param.personEmail}`
+
 '</body>`
 
 ## Client Request ==> /showForm ==> /processForm ==> View (application.jsp)
