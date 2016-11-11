@@ -20,9 +20,9 @@ Lets define and configure each of these using Eclipse IDE and write some code.
 
 	<display-name>spring-mvc-demo</display-name>
 
-	**<!-- Spring MVC Configs -->**
+	<!-- Spring MVC Configs -->
 
-	**<!-- Step 1: Configure Spring MVC Dispatcher Servlet -->**
+	<!-- Step 1: Configure Spring MVC Dispatcher Servlet -->
 	<servlet>
 		<servlet-name>dispatcher</servlet-name>
 		<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
@@ -33,7 +33,7 @@ Lets define and configure each of these using Eclipse IDE and write some code.
 		<load-on-startup>1</load-on-startup>
 	</servlet>
 
-* <!-- Step 2: Set up URL mapping for Spring MVC Dispatcher Servlet -->**
+       <!-- Step 2: Set up URL mapping for Spring MVC Dispatcher Servlet -->
 	<servlet-mapping>
 		<servlet-name>dispatcher</servlet-name>
 		<url-pattern>/</url-pattern>
@@ -41,11 +41,11 @@ Lets define and configure each of these using Eclipse IDE and write some code.
 	
 </web-app>
 
-### There are 2 steps is included in web.xml file:
+### There are 5 steps (2 in web.xml and 3 in abc...servlet.xml) to configure spring MVC:
 
 ### 1. Configure Spring MVC Dispatcher Servlet:
 
-<!-- Step 1: Configure Spring MVC Dispatcher Servlet -->
+        <!-- Step 1: Configure Spring MVC Dispatcher Servlet -->
 	<servlet>
 		<servlet-name>dispatcher</servlet-name>
 		<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
@@ -58,11 +58,11 @@ Lets define and configure each of these using Eclipse IDE and write some code.
 
 ### 2. Set up URL mapping to spring MVC Dispatcher Servlet
 
-**<!-- Step 2: Set up URL mapping for Spring MVC Dispatcher Servlet -->**
-<servlet-mapping>
-	<servlet-name>dispatcher</servlet-name>
-	<url-pattern>/</url-pattern>
-</servlet-mapping>
+        <!-- Step 2: Set up URL mapping for Spring MVC Dispatcher Servlet -->
+          <servlet-mapping>
+	     <servlet-name>dispatcher</servlet-name>
+	     <url-pattern>/</url-pattern>
+        </servlet-mapping>
 
 Upon initialization of a DispatcherServlet, the framework looks for a file named [servlet-name]-servlet.xml in the WEB-INF directory of your web application and creates the beans defined there, overriding the definitions of any beans defined with the same name in the global scope.
 
@@ -80,20 +80,19 @@ Upon initialization of a DispatcherServlet, the framework looks for a file named
     	http://www.springframework.org/schema/context/spring-context.xsd
     	http://www.springframework.org/schema/mvc
         http://www.springframework.org/schema/mvc/spring-mvc.xsd">
-	**<!-- Step 3: Add support for component scanning -->**
+	<!-- Step 3: Add support for component scanning -->
 	<context:component-scan base-package="com.mycode.springdemo" />
 
-	**<!-- Step 4: Add support for conversion, formatting and validation support -->**
+	<!-- Step 4: Add support for conversion, formatting and validation support -->
 	<mvc:annotation-driven/>
 
-	**<!-- Step 5: Define Spring MVC view resolver -->**
+	<!-- Step 5: Define Spring MVC view resolver -->
 	<bean		class="org.springframework.web.servlet.view.InternalResourceViewResolver">
 		<property name="prefix" value="/WEB-INF/view/" />
 		<property name="suffix" value=".jsp" />
 	</bean>
 
 </beans>
-
 
 ## Add configurations to file: WEB-INF/spring-mvc-demo-servlet.xml
 
@@ -108,11 +107,11 @@ To enable autodetection of such annotated controllers, you add component scannin
 <mvc:annotation-driven/>
 
 ### 5. Configure Spring MVC view resolver
-<bean
-		class="org.springframework.web.servlet.view.InternalResourceViewResolver">
-	<property name="prefix" value="/WEB-INF/view/" />
-	<property name="suffix" value=".jsp" />
-</bean>
+       <bean
+	  class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+	  <property name="prefix" value="/WEB-INF/view/" />
+	  <property name="suffix" value=".jsp" />
+      </bean>
 
 ### More about view resolver configurations:
 
