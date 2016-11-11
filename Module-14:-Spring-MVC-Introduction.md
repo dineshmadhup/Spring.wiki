@@ -165,20 +165,25 @@ You use the @RequestMapping annotation to map URLs such as /appointments onto an
 
       @RequestMapping("/")
       public String showPage() {
-           return "main-menu"; ==> _main-menu is view page_
+           return "main-menu"; ==> main-menu is view page
       }
 
 ## 5. Create view page
+
 **main-menu.jsp**
 
+<!DOCTYPE html>
 <html>
-  <body>
-    <div class="container">
-       <h2>Spring MVC Demo - Home Page</h2>
-    </div>
-  </body>
+<head>
+ <!-- load bootstrap and font awesome via CDN -->
+ <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" />
+</head>
+<body>
+<div class="container">
+<h2>Spring MVC Demo - Home Page</h2>
+</div>
+</body>
 </html>
-
 
 ### Example:
 **HomeController.java**
