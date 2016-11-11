@@ -6,7 +6,7 @@ The DispatcherServlet is an actual Servlet (it inherits from the HttpServlet bas
 
 Lets define and configure each of these using Eclipse IDE and write some code.
 
-## Spring MVC Configuration
+# Spring MVC Configuration
 
 ### The configuration files will be inside the directory: WEB-INF/web.xml
 
@@ -119,15 +119,71 @@ When app provided a “view” name Spring MVC will
 -prepend the prefix
 -append the suffix
 
-## Defining controller with @controller
+# Developing Spring Controllers and Views
+
+Development Steps:
+**1. Create a controller class**
+**2. Define Controller method**
+**3. Add Request Mapping to Controller method**
+**4. Return view page**
+**5. Create view page**
+
+## 1. Create Controller class
+
+      @Controller
+      public class HomeController {
+       ....
+       ....
+      }
+
+### Defining controller with @controller
 
 The @Controller annotation indicates that a particular class serves the role of a controller. Spring does not require you to extend any controller base class or reference the Servlet API. However, you can still reference Servlet-specific features if you need to.
 The @Controller annotation acts as a stereotype for the annotated class, indicating its role. The dispatcher scans such annotated classes for mapped methods and detects @RequestMapping annotations (see the next section).
 You can define annotated controller beans explicitly, using a standard Spring bean definition in the dispatcher's context. However, the @Controller stereotype also allows for autodetection, aligned with Spring general support for detecting component classes in the classpath and auto-registering bean definitions for them.
 
-## Defining Mapping Request with @RequestMapping
+Note: @Controller inherits from @Component ... supports scanning 
+
+## 2. Defining Controller method:
+	
+   public String showPage() {
+	return "main-menu";
+   }
+
+## 3. Add Request Mapping to Controller method:
+
+        @RequestMapping("/")
+	public String showPage() {
+		return "main-menu";
+	}
+
+### Defining Mapping Request with @RequestMapping
 
 You use the @RequestMapping annotation to map URLs such as /appointments onto an entire class or a particular handler method. Typically the class-level annotation maps a specific request path (or path pattern) onto a form controller, with additional method-level annotations narrowing the primary mapping for a specific HTTP method request method ("GET"/"POST") or specific HTTP request parameters.
+
+## 4. Return view page
+
+      @RequestMapping("/")
+      public String showPage() {
+           return "main-menu"; ==> **main-menu is view page**
+      }
+
+## 5. Create view page
+**main-menu.jsp**
+
+<!DOCTYPE html>
+<html>
+<head>
+ <!-- load bootstrap and font awesome via CDN -->
+ <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" />
+</head>
+<body>
+<div class="container">
+<h2>Spring MVC Demo - Home Page</h2>
+</div>
+</body>
+</html>
+
 
 ### Example:
 **HomeController.java**
