@@ -6,9 +6,9 @@ The DispatcherServlet is an actual Servlet (it inherits from the HttpServlet bas
 
 Lets define and configure each of these using Eclipse IDE and write some code.
 
-### Spring MVC Configuration
+## Spring MVC Configuration
 
-**The configuration files will be inside the directory: WEB-INF/web.xml**
+### The configuration files will be inside the directory: WEB-INF/web.xml
 
 **web.xml**
 
@@ -144,8 +144,8 @@ public class HomeController {
 }
 
 ## References:
-1. Spring Framework Reference Documentation
+1. Spring Framework Reference Documentation:
    http://docs.spring.io/spring-framework/docs/3.0.x/reference/mvc.html
 
-2. Luv2Code
+2. Luv2Code:
    http://www.luv2code.com
