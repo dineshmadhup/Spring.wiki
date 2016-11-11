@@ -1,5 +1,5 @@
 This description is based on code provided in module-15
-
+***
 The Spring’s approach to building a website is to submit a HTTP requests that are handled by the controller. The controller can be identified by @Controller annotation. 
 
 The ApplicationController in below code using a controller method to show the initial HTML form.
@@ -80,13 +80,13 @@ The HTML form then sends a GET request for /processForm by returning the name of
 
 <head>
 
-<title>Application form</title>
+     <title>Application form</title>
 
 </head>
 
 <body>
 
-Thank you for submitting application form to us!
+   Thank you for submitting application form to us!
 
 <h2>Your Details: </h2>
 
