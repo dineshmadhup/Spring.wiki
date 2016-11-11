@@ -30,19 +30,15 @@ The mapping annotations allows us to use map HTTP requests to specific controlle
 
 ### application-form.jsp:
 
-<html>
+  <html>
+     <head>
+        <title>Application form</title>
+    </head>
+  <body>
 
-<head>
+      <h2>Application Form:</h2>
 
-<title>Application form</title>
-
-</head>
-
-<body>
-
-	<h2>Application Form:</h2>
-
-     <form action="processForm" method="GET">
+      <form action="processForm" method="GET">
 
      <input type="text" name="personName" placeholder="Your full name please"/>
 
@@ -77,28 +73,25 @@ The HTML form then sends a GET request for /processForm by returning the name of
 ## view:
 
 ### application.jsp
-
-<head>
-
+  <head>
      <title>Application form</title>
+  </head>
 
-</head>
-
-<body>
+  <body>
 
    Thank you for submitting application form to us!
 
-<h2>Your Details: </h2>
+  <h2>Your Details: </h2>
 
-Name: ${param.personName}
+ Name: ${param.personName}
 
-Address: ${param.personAddress}
+ Address: ${param.personAddress}
 
-Email: ${param.personEmail}
+ Email: ${param.personEmail}
 
-Phone: ${param.personEmail}
+ Phone: ${param.personEmail}
     
-</body>
+ </body>
 
 ## Client Request ==> /showForm ==> /processForm ==> View (application.jsp)
 
