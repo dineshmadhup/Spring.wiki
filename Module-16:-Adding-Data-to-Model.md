@@ -97,7 +97,8 @@ Phone: ${param.personPhone}
 		}
 
 
-=> In this approach spring will read parameter from request: personName, personAddress, personEmail, personEmail, personPhone 
+=> In this approach spring will read parameter from request: personName, personAddress, personEmail, personEmail, personPhone.
+
 => And bind it to the variable: pName, pAddress, pEmail, pPhone respectively.
 
 
@@ -119,5 +120,6 @@ String pPhone = request.getParameter(“personPhone");
 http://docs.spring.io/spring/docs/3.1.x/spring-framework-reference/htmlsingle/spring-framework-reference.html#mvc-ann-requestparam
 
 2. luv2code: http:luv2code.com
+
 3. javapapers: http://javapapers.com/spring/spring-annotation-based-controllers/
 
