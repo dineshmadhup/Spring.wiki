@@ -47,16 +47,25 @@ public class ApplicationController {
 }
 ### In main-menu.jsp (Client)
 
-<!DOCTYPE html>
-<html>
-<body>
-<h2>Spring MVC Demo - Home Page</h2>
-<hr>
-<a href="admission/showForm">Application Form</a>
-<br><br>
-<a href="sholarship/showForm">Scholarship Form</a>
-</body>
-</html>
+`<!DOCTYPE html>`
+
+`<html>`
+
+`<body>`
+
+`<h2>Spring MVC Demo - Home Page</h2>`
+
+`<hr>`
+
+`<a href="admission/showForm">Application Form</a>`
+
+`<br><br>`
+
+`<a href="sholarship/showForm">Scholarship Form</a>`
+
+`</body>`
+
+`</html>`
 
 1. When user choose admission then it maps to AdmissionController with method showForm.
 /admission/showForm
