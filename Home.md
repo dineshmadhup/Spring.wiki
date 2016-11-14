@@ -4,11 +4,11 @@ List of Modules:
 
 [Module 1: Spring Introduction](https://github.com/dineshmadhup/Spring/wiki/Module-1:-Spring-Introduction)
 
-Module 2: Spring Bean Scope
+[Module 2: Spring Bean Scope with Full XML Config](https://github.com/dineshmadhup/Spring/wiki/Module-2:-Spring-Bean-Scope-with-Full-XML-Config)
 
-Module 3: Spring Bean Life Cycle
+[Module 3: Spring Bean Life Cycle with Full XML Config](https://github.com/dineshmadhup/Spring/wiki/Module-3:-Spring-Bean-Life-Cycle-with-Full-XML-Config)
 
-Module 4: Spring Configuration with javannotation
+[Module 4: Spring Configuration with Java Annotation using XML Component Scan](https://github.com/dineshmadhup/Spring/wiki/Module-4:-Spring-Configuration-with-Java-Annotation-using-XML-Component-Scan)
 
 Module 5: Spring Configuration with autowiring and Constructor Injection
 
