@@ -18,9 +18,9 @@
 
 ## Configuration of Spring Container
 
-The primary function of configuring spring container is
-	To create and manage objects (Inversion of Control)
-	To inject object’s dependencies (dependency injection)
+The primary function of configuring spring container is <br>
+	- To create and manage objects (Inversion of Control) <br>
+	- To inject object’s dependencies (dependency injection) <br>
 
 ## There are 3 ways of configuring Spring Container:
 1. XML configuration file
