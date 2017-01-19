@@ -36,7 +36,7 @@ The primary function of configuring spring container is <br>
 
 XML Configuration File: applicationContext.xml
 
-## Steps 1: Configure Spring Beans
+## Step 1: Configure Spring Beans
 
 **applicationContext.xml**
 
