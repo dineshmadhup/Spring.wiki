@@ -3,6 +3,7 @@
 
 ![](https://github.com/dineshmadhup/Spring/blob/master/Module-1-spring-DI/images/Module-1-Spring-Introduction.png)
 
+**How I have explained EmployeeService is injected in Manager using Dependency Injection (Constructor Injection Type)**
 
 ## Configuration of Spring Container
 
@@ -20,6 +21,7 @@ The primary function of configuring spring container is <br>
 2. Create a Spring Container
 3. Retrieve a beans from Spring Container
 
+### XML configuration file
 **Steps:**
 
 XML Configuration File: applicationContext.xml
@@ -38,23 +40,24 @@ XML Configuration File: applicationContext.xml
 
 `</beans>`
 
-Here com.branch.springwork.MarkettingTeam is the fully qualified name of implementation class named MarkettingTeam.
+Here **com.branch.springwork.MarkettingTeam** is the fully qualified name of implementation class named MarkettingTeam.
 
 ## Step 2: Create a Spring Container
 
-Spring container is generally known as ApplicationContext. _Reference: Spring Documentation_
+Spring container is generally known as ApplicationContext.
 
-ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
+       ClassPathXmlApplicationContext context =
+                                      new ClassPathXmlApplicationContext("applicationContext.xml");
 
 ## Step 3: Retrieve a beans from Spring Container
 
-// create a spring container
-ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
+      // create a spring container
+      ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
 
-// retrieve beans from spring container
-Manager manager = context.getBean("**myTeam**", **Manager.class**);
+      // retrieve beans from spring container
+      Manager manager = context.getBean("**myTeam**", **Manager.class**);
 
-In applicationContext.xml file:
+      In applicationContext.xml file:
                         <bean id="**myTeam**"
                               class=“com.branch.springwork.**MarkettingTeam**">
 
@@ -67,11 +70,11 @@ In applicationContext.xml file:
 
 In applicationContext.xml file, we have following lines of bean id code and constructor injection
 
-<bean id="myService"
-    	class="com.branch.springwork.MyEmployeeService" />
+      <bean id="myService"
+    	      class="com.branch.springwork.MyEmployeeService" />
     
-<bean id="myTeam"
-    	class=“com.branch.springwork.MarkettingTeam”>
+      <bean id="myTeam"
+    	      class=“com.branch.springwork.MarkettingTeam”>
 	
 	<constructor-arg ref="myService" />
 
