@@ -3,7 +3,8 @@
 
 ![](https://github.com/dineshmadhup/Spring/blob/master/Module-1-spring-DI/images/Module-1-Spring-Introduction.png)
 
-**How I have explained EmployeeService is injected in Manager using Dependency Injection (Constructor Injection Type)**
+### How EmployeeService ca be injected in Manager using Dependency Injection (Constructor Injection Type)?
+**Lets follow the steps to do this:**
 
 ## Configuration of Spring Container
 
@@ -46,7 +47,7 @@ Here **com.branch.springwork.MarkettingTeam** is the fully qualified name of imp
 
 Spring container is generally known as ApplicationContext.
 
-       ClassPathXmlApplicationContext context =
+       ClassPathXmlApplicationContext context = <br>
                                       new ClassPathXmlApplicationContext("applicationContext.xml");
 
 ## Step 3: Retrieve a beans from Spring Container
@@ -58,8 +59,8 @@ Spring container is generally known as ApplicationContext.
       Manager manager = context.getBean("**myTeam**", **Manager.class**);
 
       In applicationContext.xml file:
-                        <bean id="**myTeam**"
-                              class=“com.branch.springwork.**MarkettingTeam**">
+                        <bean id="myTeam" <br>
+                              class=“com.branch.springwork.MarkettingTeam">
 
 **myTeam** is bean id in which should match with configuration file (applicationContext.xml). **Manager.class** is interface which is implemented in MarkettingTeam
 
