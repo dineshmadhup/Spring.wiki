@@ -47,20 +47,20 @@ Here **com.branch.springwork.MarkettingTeam** is the fully qualified name of imp
 
 Spring container is generally known as ApplicationContext.
 
-       ClassPathXmlApplicationContext context = <br>
-                                      new ClassPathXmlApplicationContext("applicationContext.xml");
+ClassPathXmlApplicationContext context =
+                          new ClassPathXmlApplicationContext("applicationContext.xml");
 
 ## Step 3: Retrieve a beans from Spring Container
 
-      // create a spring container
-      ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
+// create a spring container
+ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
 
-      // retrieve beans from spring container
-      Manager manager = context.getBean("**myTeam**", **Manager.class**);
+// retrieve beans from spring container
+Manager manager = context.getBean("**myTeam**", **Manager.class**);
 
-      In applicationContext.xml file:
-                        <bean id="myTeam" <br>
-                              class=“com.branch.springwork.MarkettingTeam">
+In applicationContext.xml file:
+                  <bean id="myTeam" <br>
+                        class=“com.branch.springwork.MarkettingTeam">
 
 **myTeam** is bean id in which should match with configuration file (applicationContext.xml). **Manager.class** is interface which is implemented in MarkettingTeam
 
