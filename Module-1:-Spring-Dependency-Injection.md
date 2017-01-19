@@ -1,19 +1,7 @@
 
-# Spring Introduction Example
+# Spring Dependency Injection
 
-## Interfaces:
-
-	EmployeeService.java
-		getMarketSaleStatus(); =>Method
-	Manager.java
-		getDailyTaskUpdate();  =>Method
-		getDailySale();  =>Method
-
-## Classes:
-
-	EngineeringTeam.java
-	MarkettingTeam.java
-	TestSpringApp.java
+![](https://github.com/dineshmadhup/Spring/blob/master/Module-1-spring-DI/images/Module-1-Spring-Introduction.png)
 
 
 ## Configuration of Spring Container
