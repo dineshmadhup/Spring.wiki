@@ -52,20 +52,21 @@ Spring container is generally known as ApplicationContext.
 
 ## Step 3: Retrieve a beans from Spring Container
 
-// create a spring container
-ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
+      // create a spring container
+      ClassPathXmlApplicationContext context = 
+               new ClassPathXmlApplicationContext("applicationContext.xml");
 
-// retrieve beans from spring container
-Manager manager = context.getBean("myTeam**", Manager.class);
+     // retrieve beans from spring container
+     Manager manager = context.getBean("myTeam**", Manager.class);
 
-In applicationContext.xml file:
+     In applicationContext.xml file:
                   <bean id="myTeam" <br>
                         class=“com.branch.springwork.MarkettingTeam">
 
 **myTeam** is bean id in which should match with configuration file (applicationContext.xml). **Manager.class** is interface which is implemented in MarkettingTeam
 
 
-## Injection Types: In this project I have used Constructor injection
+## Dependency Injection: In this project I have used Constructor injection
 
 ### How Spring Framework process the config File:
 
@@ -81,6 +82,5 @@ In applicationContext.xml file, we have following lines of bean id code and cons
 
 With the reference of above bean id, what Spring Framework creates behind the scene is:
 
-EmployeeService myService = new MyEmployeeService()
-
-Manager myteam = new MarkettingTeam(myService)
+     EmployeeService myService = new MyEmployeeService()
+     Manager myteam = new MarkettingTeam(myService)
