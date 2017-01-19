@@ -47,7 +47,9 @@ Here **com.branch.springwork.MarkettingTeam** is the fully qualified name of imp
 
 Spring container is generally known as ApplicationContext.
 
-     ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");
+     ClassPathXmlApplicationContext context =
+
+                  new ClassPathXmlApplicationContext("applicationContext.xml");
 
 ## Step 3: Retrieve a beans from Spring Container
 
