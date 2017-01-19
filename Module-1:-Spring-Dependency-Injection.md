@@ -31,15 +31,11 @@ XML Configuration File: applicationContext.xml
 
 **applicationContext.xml**
 
-`<beans ...>`
-
-`<bean id="myTeam"`
-    	
-     class="com.branch.springwork.MarkettingTeam">
-    	
-`</bean>`
-
-`</beans>`
+     <beans ...>
+     <bean id="myTeam"   	
+          class="com.branch.springwork.MarkettingTeam">    	
+     </bean>
+     </beans>
 
 Here **com.branch.springwork.MarkettingTeam** is the fully qualified name of implementation class named MarkettingTeam.
 
@@ -60,10 +56,11 @@ Spring container is generally known as ApplicationContext.
      Manager manager = context.getBean("myTeam**", Manager.class);
 
      In applicationContext.xml file:
-                  <bean id="myTeam" <br>
+                  <bean id="myTeam"
                         class=“com.branch.springwork.MarkettingTeam">
 
-**myTeam** is bean id in which should match with configuration file (applicationContext.xml). **Manager.class** is interface which is implemented in MarkettingTeam
+**myTeam** is bean id in which should match with configuration file (applicationContext.xml). <br>
+**Manager.class** is interface which is implemented in MarkettingTeam
 
 
 ## Dependency Injection: In this project I have used Constructor injection
@@ -74,10 +71,8 @@ In applicationContext.xml file, we have following lines of bean id code and cons
 
       <bean id="myService"
     	      class="com.branch.springwork.MyEmployeeService" />
-    
       <bean id="myTeam"
     	      class=“com.branch.springwork.MarkettingTeam”>
-	
 	<constructor-arg ref="myService" />
 
 With the reference of above bean id, what Spring Framework creates behind the scene is:
